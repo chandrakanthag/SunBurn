@@ -1,0 +1,106 @@
+body{
+    margin: 0;
+}
+.container {
+  width: 100%;
+  margin: 0 auto;
+  
+}
+header {
+    background-color: rgb(255, 206, 143);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(179, 255, 254);
+}
+
+footer{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;  
+    background-color: rgb(183, 255, 207);  
+    justify-content: center;
+}
+
+.post {
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+}
+
+.reg{
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 20px auto;
+    gap: 10px;
+    width: 60%;
+    height: auto;
+    padding: 10px;
+    align-self: center;
+}
+.reg button{
+    width: 40%;
+    align-self: center;
+    cursor: pointer;
+}
+.web{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+}
+
+
+@media screen and (max-width: 500px) {
+    .web{
+        display: none;
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-evenly;
+
+    }
+    .mob{
+        display: flex;
+        justify-content: center;
+    }
+    .mob select {
+        border-radius: 10px;
+        border-width: 2px;
+        border-color: black;
+        padding: 5px;
+        margin: 10px;
+        font-weight: bold;
+    }
+}
+
+@media screen and (min-width: 500px) {
+    .web{
+        display: flex;
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-evenly;
+
+    }
+    .mob{
+        display: none;
+    }
+}
+#err{
+    color: black;
+    visibility: hidden;
+    color: rgb(255, 0, 0);
+}
+
+.msg{
+    display: flex;
+    width: 100%;
+    height : 50px;
+    align-self: center;
+    justify-content: center;
+}
